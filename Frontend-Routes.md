@@ -16,20 +16,12 @@ This page displays a sign up form
 * `GET /sign-up`
 * `POST /sign-up`
 
-## `/`
-This page displays the server navbar and a list of all the public servers available to join.
-* `GET /`
 
 ## `/servers/:id/`
-This page displays the server and it's channels.
-* `GET /servers/:id/`
-* `POST /servers/:id/delete`
+This page displays available scrolls.
+* `GET /scrolls`
 
-## `/channels/:id`
-This page displays the channel and it's chat.
-* `GET /channels/:id`
-* `POST /channels/:id/delete`
-
-## `/servers/`
-This page displays all the public servers of the website
-* `GET /servers/:id/`
+## `/log`
+This page displays the log and it's chat.
+* `GET /log`
+* `POST /log`
