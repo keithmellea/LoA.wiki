@@ -1,1 +1,1 @@
-Welcome to the Forum wiki!
+Welcome to the LoA wiki!
