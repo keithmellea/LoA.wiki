@@ -1,30 +1,34 @@
-Table Players {
-  id int [pk, increment]
-  name varchar unique
-  gender varchar
-  bio varchar
-  hashed_password varchar
-}
 
-Table Scrolls {
-id integer
-title varchar
-author varchar
-published date
-body varchar
+## `Players`
 
-}
-
-Table Logs {
-  id int [pk, increment] // auto-increment
-  content text
-  created_at timestamp
-  updated_at timestamp
-  author varchar
-}
+| Column Name     | Data Type  | Details               |
+|-----------------|------------|-----------------------|
+| id              | Integer    | Not Null, Primary Key |
+| email           | String     | Not Null              |
+| name            | String(15) | Not Null, Unique      |
+| bio             | String(300)| Not Null              |
+| hashed_password | String(15) | Not Null, Unique      |
+| created_at      | dateTime   | Not Null              |
+| updated_at      | dateTime   | Not Null              |
 
 
+## `Scrolls`
 
-Ref: "Scrolls"."author" < "Players"."name"
+| Column Name     | Data Type  | Details               |
+|-----------------|------------|-----------------------|
+| id              | Integer    | Not Null, Primary Key |
+| author          | String     | Not Null              |
+| title           | String(50) | Not Null, Unique      |
+| published       | dateTime.  | Not Null              |
+| body            | Text       | Not Null              |
+| created_at      | dateTime   | Not Null              |
+| updated_at      | dateTime   | Not Null              |
 
-Ref: "Logs"."author" < "Players"."name"
+## `chats`
+
+| Column Name      | Data Type | Details             |
+|---------------|-----------|------------------------|
+| id            | Integer   | Not Null, Primary Key  |
+| content       | Text      | Not Null               |
+| created_at    | dateTime  | Not Null               |
+| updated_at    | dateTime  | Not Null               |
