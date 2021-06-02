@@ -17,7 +17,7 @@ This page displays a sign up form
 * `POST /sign-up`
 
 
-## `/servers/:id/`
+## `/scrolls`
 This page displays available scrolls.
 * `GET /scrolls`
 
